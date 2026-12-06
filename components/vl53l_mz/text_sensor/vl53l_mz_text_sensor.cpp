@@ -6,6 +6,10 @@
 
 #include <cinttypes>
 
+#if __has_include("esphome/core/alloc_helpers.h")
+#include "esphome/core/alloc_helpers.h"
+#endif
+
 namespace esphome::vl53l_mz {
 static const auto TAG = "vl53l_mz_text_sensor";
 
